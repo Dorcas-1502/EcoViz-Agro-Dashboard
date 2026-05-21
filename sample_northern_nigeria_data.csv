@@ -1,0 +1,11 @@
+State,Crop,Year,Rainfall_mm,Soil_Moisture_%,Yield_ton_ha
+Kano,Maize,2023,450,65,2.8
+Kaduna,Sorghum,2023,380,58,1.9
+Katsina,Millet,2024,520,72,3.2
+Sokoto,Maize,2024,410,60,2.4
+Bauchi,Sorghum,2023,390,55,1.7
+Kano,Sorghum,2024,420,62,2.1
+Kaduna,Maize,2023,480,68,3.0
+Katsina,Sorghum,2023,360,52,1.6
+Sokoto,Millet,2024,500,70,2.9
+Bauchi,Maize,2024,430,59,2.5
